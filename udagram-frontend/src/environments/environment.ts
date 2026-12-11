@@ -5,7 +5,8 @@
 export const environment = {
   production: false,
   appName: 'Udagram',
-  apiHost: 'http://localhost:8080/api/v0'
+  apiHost:
+    'http://k8s-default-publicre-e7f0defe6b-833e9acae1905265.elb.us-east-1.amazonaws.com:8080/api/v0',
 };
 
 /*
